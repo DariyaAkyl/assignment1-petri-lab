@@ -52,7 +52,7 @@ public class Microbe {
         return true;
     }
     public boolean eat(int food) {
-        if (!(alive || food <= 0)) {
+        if (!alive || food <= 0) {
             return false;
         }
         if (food > 100 - energy) {
